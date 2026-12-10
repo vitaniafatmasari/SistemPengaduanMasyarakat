@@ -1,0 +1,1 @@
+<main class="container section"><?php $r=report_by_ticket((string)($_GET['ticket']??''));if($r){$r=public_report($r);require __DIR__.'/../includes/detail-content.php';}else{?><div class="empty"><h2>Pengaduan tidak ditemukan</h2><a class="btn" href="<?=h(url('lacak'))?>">Lacak pengaduan</a></div><?php }?></main>

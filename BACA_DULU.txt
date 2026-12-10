@@ -1,0 +1,11 @@
+INI PAKET PHP NATIVE + MYSQL/MARIADB UNTUK XAMPP.
+
+1. Ekstrak folder SistemPengaduanMasyarakat ke C:\xampp\htdocs\
+2. Jalankan Apache dan MySQL.
+3. Impor database/db_pengaduan_masyarakat.sql dari ZIP INI di phpMyAdmin.
+4. Buka http://localhost/SistemPengaduanMasyarakat/
+5. Admin demo: admin / DemoPengaduan!2026
+6. Ganti kata sandi pada login pertama.
+
+Jangan gunakan SQL dari ZIP Lovable sebelumnya.
+Lihat README.md untuk panduan lengkap dan docs/pengujian.md untuk hasil uji.

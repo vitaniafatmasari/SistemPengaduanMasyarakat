@@ -1,0 +1,7 @@
+.env
+*.local.php
+*.log
+uploads/pengaduan/*
+!uploads/pengaduan/.gitkeep
+!uploads/.htaccess
+.DS_Store

@@ -1,0 +1,10 @@
+Options -Indexes
+DirectoryIndex index.php
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^(config|database|includes|pages|admin|actions|tests|docs|uploads)(/|$) - [F,L,NC]
+RewriteRule (^|/)\. - [F,L]
+</IfModule>
+<FilesMatch "^(README\.md|.*\.sql|.*\.local\.php)$">
+Require all denied
+</FilesMatch>

@@ -1,0 +1,2 @@
+<?php $ticket=$_SESSION['success_ticket']??'';if(!$ticket){go('pengaduan');}?>
+<main class="container section"><div class="success-result"><?=icon('check',60)?><h1>Pengaduan berhasil dikirim!</h1><p>Simpan nomor tiket berikut untuk memantau perkembangan laporan Anda.</p><div class="ticket-result"><?=h($ticket)?></div><button class="btn outline" type="button" data-copy="<?=h($ticket)?>">Salin tiket</button><a class="btn" href="<?=h(url('detail',['ticket'=>$ticket]))?>">Lihat perkembangan <?=icon('arrow',16)?></a><p id="copy-result" role="status"></p></div></main>
