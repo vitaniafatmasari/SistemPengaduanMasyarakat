@@ -79,6 +79,32 @@ check(
     list_reports(['q' => $ticket])['count'] === 1,
     'Pencarian tiket menemukan satu laporan'
 );
+check(
+    list_reports([
+        'q' => $ticket,
+        'kategori' => '1'
+    ])['count'] === 1,
+    'Filter kategori menemukan laporan yang sesuai'
+);
+
+check(
+    list_reports([
+        'q' => $ticket,
+        'status' => 'Menunggu'
+    ])['count'] === 1,
+    'Filter status menemukan laporan yang sesuai'
+);
+
+$paginationTest = list_reports([
+    'q' => $ticket,
+    'halaman' => 999
+]);
+
+check(
+    $paginationTest['page'] === 1 &&
+    $paginationTest['pages'] === 1,
+    'Pagination membatasi nomor halaman melebihi jumlah halaman'
+);
 
 $public = public_report($r);
 
