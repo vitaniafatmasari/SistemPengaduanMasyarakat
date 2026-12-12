@@ -1,1 +1,0 @@
-Dokumentasi sementara untuk simulasi rollback Git.
